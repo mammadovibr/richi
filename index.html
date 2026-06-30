@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#14151d" />
+  <title>Арина и Риччи</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="app" aria-label="Игра Арина и Риччи">
+    <canvas id="gameCanvas"></canvas>
+    <section id="menu" class="screen active">
+      <div class="menu-panel">
+        <p class="kicker">40 секунд порядка</p>
+        <h1>Арина и Риччи</h1>
+        <p class="rules">Риччи бегает по комнате и оставляет сюрпризы. Управляй Ариной джойстиком, подбегай к какашке и жми «Убрать». Если на полу станет больше 5 какашек - проигрыш. Продержись 40 секунд.</p>
+        <button id="startButton" class="primary-button">Играть</button>
+      </div>
+    </section>
+    <section id="result" class="screen">
+      <div class="menu-panel">
+        <p id="resultKicker" class="kicker">Финиш</p>
+        <h2 id="resultTitle">Победа!</h2>
+        <p id="resultText" class="rules">Комната спасена.</p>
+        <button id="restartButton" class="primary-button">Еще раз</button>
+      </div>
+    </section>
+    <div id="hud" class="hud" aria-hidden="true">
+      <div class="hud-pill"><span>Время</span><strong id="timeValue">40</strong></div>
+      <div class="hud-pill"><span>Какашки</span><strong id="poopValue">0/5</strong></div>
+    </div>
+    <div id="cleanProgress" class="clean-progress" aria-hidden="true"><span>Уборка</span><div><i id="cleanFill"></i></div></div>
+    <div id="controls" class="controls" aria-hidden="true">
+      <div id="joystick" class="joystick"><div id="stick" class="stick"></div></div>
+      <button id="cleanButton" class="clean-button">Убрать</button>
+    </div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
